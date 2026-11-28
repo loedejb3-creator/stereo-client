@@ -1,0 +1,29 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+modId="stereo"
+version="1.0.0"
+displayName="Stereo Client"
+authors="Stereo Client"
+description='''
+Free & open source client features: zoom, fullbright, FPS/CPS counters, coordinates, keystrokes HUD and hit delay fix.
+'''
+
+[[dependencies.stereo]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.0,)"
+ordering="NONE"
+side="CLIENT"
+
+[[dependencies.stereo]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,1.22)"
+ordering="NONE"
+side="CLIENT"
+
+[[mixins]]
+config="stereo.mixins.json"
