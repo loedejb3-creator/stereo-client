@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "minVersion": "0.8.5",
+  "package": "com.stereo.fabric.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "refmap": "stereo.refmap.json",
+  "client": [
+    "InGameHudMixin",
+    "GameRendererMixin",
+    "MouseMixin",
+    "LightmapTextureManagerMixin",
+    "PlayerEntityMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
