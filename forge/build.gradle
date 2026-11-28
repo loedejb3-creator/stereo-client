@@ -13,7 +13,7 @@ dependencies {
 
 tasks.named('jar') {
     from {
-        configurations.runtimeClasspath.filter { it.name.startsWith('common') }.collect { zipTree(it) }
+        configurations.runtimeClasspath.filter { it.name == 'common-1.0.0.jar' }.collect { zipTree(it) }
     }
     duplicatesStrategy = DuplicatesStrategy.EXCLUDE
 }
