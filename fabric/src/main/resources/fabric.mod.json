@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "stereo",
+  "version": "1.0.0",
+  "name": "Stereo Client",
+  "description": "Free & open source client features: zoom, fullbright, FPS/CPS counters, coordinates, keystrokes HUD and hit delay fix.",
+  "authors": ["Stereo Client"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.stereo.fabric.StereoFabric"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "fabric-api": "*"
+  },
+  "mixins": ["stereo.mixins.json"]
+}
