@@ -1,0 +1,19 @@
+plugins {
+    id 'net.minecraftforge.gradle' version '6.0.54'
+}
+
+minecraft {
+    mappings channel: 'official', version: '1.21.1'
+}
+
+dependencies {
+    minecraft 'net.minecraftforge:forge:1.21.1-52.1.21'
+    implementation 'com.stereo:common'
+}
+
+tasks.named('jar') {
+    from {
+        configurations.runtimeClasspath.filter { it.name.startsWith('common') }.collect { zipTree(it) }
+    }
+    duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+}
