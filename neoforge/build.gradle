@@ -1,0 +1,25 @@
+plugins {
+    id 'net.neoforged.moddev' version '2.0.149'
+}
+
+neoForge {
+    version = '21.1.268'
+    mods {
+        stereo { sourceSet sourceSets.main }
+    }
+    runs {
+        client { client() }
+    }
+}
+
+base {
+    archivesName = 'stereo-neoforge'
+}
+
+dependencies {
+    implementation project(':common')
+}
+
+tasks.named('jar') {
+    from(project(':common').sourceSets.main.output)
+}
