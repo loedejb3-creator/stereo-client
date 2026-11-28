@@ -1,0 +1,25 @@
+plugins {
+    id 'fabric-loom' version '1.9.2'
+}
+
+base {
+    archivesName = 'stereo-fabric'
+}
+
+dependencies {
+    implementation project(':common')
+    minecraft 'com.mojang:minecraft:1.21.1'
+    mappings 'net.fabricmc:yarn:1.21.1+build.3:v2'
+    modImplementation 'net.fabricmc:fabric-loader:0.20.1'
+    modImplementation 'net.fabricmc.fabric-api:fabric-api:0.116.18+1.21.1'
+}
+
+loom {
+    mixin {
+        defaultRefmapName = 'stereo.refmap.json'
+    }
+}
+
+tasks.jar {
+    from(project(':common').sourceSets.main.output)
+}
